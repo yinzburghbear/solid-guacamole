@@ -20,9 +20,6 @@ CREATE_MISSING_STUDIOS:    bool = False
 CREATE_MISSING_TAGS:       bool = True
 MERGE_EXISTING_TAGS:       bool = True
 
-# Metadata readiness settings
-METADATA_WAIT_TIMEOUT: int = 15
-METADATA_POLL_INTERVAL: float = 0.5
 
 def scrape_is_valid(scrape_input: dict | list[dict] | None) -> bool:
     if scrape_input is None:
@@ -85,7 +82,7 @@ log.info(f"ScanImageScrape: triggered for image {image_id}")
 # assigning studio/performer/tags first, so
 # imagescraper can resolve the studio name.
 # ─────────────────────────────────────────────
-# time.sleep(2)
+time.sleep(5)
 
 # ─────────────────────────────────────────────
 # Validate the scraper is available
@@ -103,44 +100,11 @@ if SCRAPER_ID not in scraper_ids:
 # ─────────────────────────────────────────────
 # Fetch the full image record from Stash
 # ─────────────────────────────────────────────
-# ─────────────────────────────────────────────
-# Wait for DefaultDataForPath to assign studio
-# metadata before attempting to scrape.
-# ─────────────────────────────────────────────
+image: dict | None = stash.find_image(image_id)
 
-start_time = time.monotonic()
-deadline = start_time + METADATA_WAIT_TIMEOUT
-image: dict | None = None
-waiting_logged = False
-
-while True:
-    image = stash.find_image(image_id)
-
-    if image and (image.get("studio") or {}).get("id"):
-        elapsed = time.monotonic() - start_time
-        studio_name = image["studio"].get("name", "Unknown")
-
-        log.debug(
-            f"ScanImageScrape: image {image_id} ready "
-            f"after {elapsed:.2f}s — studio: {studio_name}"
-        )
-        break
-
-    if time.monotonic() >= deadline:
-        log.warning(
-            f"ScanImageScrape: image {image_id} still has "
-            f"no studio after {METADATA_WAIT_TIMEOUT}s — skipping"
-        )
-        sys.exit(0)
-
-    if not waiting_logged:
-        log.info(
-            f"ScanImageScrape: waiting for studio "
-            f"assignment on image {image_id}"
-        )
-        waiting_logged = True
-
-    time.sleep(METADATA_POLL_INTERVAL)
+if not image:
+    log.error(f"ScanImageScrape: could not find image {image_id} in Stash — exiting")
+    sys.exit(0)
 
 # ─────────────────────────────────────────────
 # Scrape
