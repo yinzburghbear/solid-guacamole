@@ -82,7 +82,7 @@ log.info(f"ScanImageScrape: triggered for image {image_id}")
 # assigning studio/performer/tags first, so
 # imagescraper can resolve the studio name.
 # ─────────────────────────────────────────────
-time.sleep(5)
+time.sleep(2)
 
 # ─────────────────────────────────────────────
 # Validate the scraper is available
