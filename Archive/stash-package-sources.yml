@@ -1,0 +1,286 @@
+    package_sources:
+        - localpath: 01-Custom/badyinzbear-solidguacamole
+          name: badyinzbear-solidguacamole
+          url: https://yinzburghbear.github.io/solid-guacamole/main/index.yml
+        - localpath: 02-Official/stashapp
+          name: stashapp
+          url: https://stashapp.github.io/CommunityScripts/stable/index.yml
+        - localpath: 03-Community/706f726e6163636f756e74
+          name: 706f726e6163636f756e74
+          url: https://706f726e6163636f756e74.github.io/stashapp-plugins/main/index.yml
+        - localpath: 03-Community/alph4twelve
+          name: alph4twelve
+          url: https://raw.githubusercontent.com/alph4twelve/stash-plugins/main/index.yml
+        - localpath: 03-Community/AnonTester
+          name: AnonTester
+          url: https://raw.githubusercontent.com/AnonTester/stash-plugin-repo/main/index.yml
+        - localpath: 03-Community/anonym88312
+          name: anonym88312
+          url: https://anonym88312.github.io/stash-pmv-plugins/index.yml
+        - localpath: 03-Community/blackstar3000
+          name: blackstar3000
+          url: https://blackstar3000.github.io/stash-plugins-blackstar/main/index.yml
+        - localpath: 03-Community/bprpisync
+          name: bprpisync
+          url: https://bprpisync.github.io/stash/main/index.yml
+        - localpath: 03-Community/candyboudoir
+          name: candyboudoir
+          url: https://candyboudoir.github.io/index.yml
+        - localpath: 03-Community/carrotwaxr_stash-plugins
+          name: carrotwaxr_stash-plugins
+          url: https://carrotwaxr.github.io/stash-plugins/stable/index.yml
+        - localpath: 03-Community/carrotwaxr_stash-sense
+          name: carrotwaxr_stash-sense
+          url: https://carrotwaxr.github.io/stash-sense/plugin/index.yml
+        - localpath: 03-Community/ceequester
+          name: ceequester
+          url: https://ceequester.github.io/CommunityScripts/stable/index.yml
+        - localpath: 03-Community/codddarrr
+          name: codddarrr
+          url: https://codddarrr.github.io/stashapp-plugins-repo/main/index.yml
+        - localpath: 03-Community/coderdudeo
+          name: coderdudeo
+          url: https://coderdudeo.github.io/CoderDudeo-Stash-Plugins/index.yml
+        - localpath: 03-Community/crudecreations
+          name: crudecreations
+          url: https://crudecreations.github.io/stash-plugins/stable/plugins.yaml
+        - localpath: 03-Community/d0t-d0t-d0t
+          name: d0t-d0t-d0t
+          url: https://raw.githubusercontent.com/d0t-d0t-d0t/stash-repo/main/index.yml
+        - localpath: 03-Community/d67-stash
+          name: d67-stash
+          url: https://d67-stash.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/dmanitoba
+          name: dmanitoba
+          url: https://dmanitoba.github.io/stash_plugins/main/index.yml
+        - localpath: 03-Community/dogmadragon_7dJx1qP-stash-plugins
+          name: dogmadragon_7dJx1qP-stash-plugins
+          url: https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml
+        - localpath: 03-Community/dogmadragon_plugins
+          name: dogmadragon_plugins
+          url: https://dogmadragon.github.io/plugins/main/index.yml
+        - localpath: 03-Community/dopeniko
+          name: dopeniko
+          url: https://dopeniko.github.io/stash-scripts/main/index.yml
+        - localpath: 03-Community/druidblack
+          name: druidblack
+          url: https://druidblack.github.io/stash-plugin/main/index.yml
+        - localpath: 03-Community/dtt-git
+          name: dtt-git
+          url: https://dtt-git.github.io/stash-battle/main/index.yml
+        - localpath: 03-Community/dude-stash
+          name: dude-stash
+          url: https://dude-stash.github.io/ultimate-stash-plugins/main/index.yml
+        - localpath: 03-Community/ed36080666_stashapp_plugin_background_images
+          name: ed36080666_stashapp_plugin_background_images
+          url: https://raw.githubusercontent.com/ed36080666/stashapp_plugin_background_images/main/index.yml
+        - localpath: 03-Community/ed36080666_stashapp_recommendation_engine
+          name: ed36080666_stashapp_recommendation_engine
+          url: https://raw.githubusercontent.com/ed36080666/stashapp_recommendation_engine/main/index.yml
+        - localpath: 03-Community/ed36080666_stashapp_theme_plex_redux
+          name: ed36080666_stashapp_theme_plex_redux
+          url: https://raw.githubusercontent.com/ed36080666/stashapp_theme_plex_redux/main/index.yml
+        - localpath: 03-Community/ed36080666_stashapp_theme_star_ratings
+          name: ed36080666_stashapp_theme_star_ratings
+          url: https://raw.githubusercontent.com/ed36080666/stashapp_theme_star_ratings/main/index.yml
+        - localpath: 03-Community/espionage9248
+          name: espionage9248
+          url: https://espionage9248.github.io/Restash/index.yml
+        - localpath: 03-Community/esumaka
+          name: esumaka
+          url: https://esumaka.github.io/stash-plugin-repo/main/index.yml
+        - localpath: 03-Community/eviepayne
+          name: eviepayne
+          url: https://eviepayne.github.io/whisparr-bridge/master/index.yml
+        - localpath: 03-Community/evolite
+          name: evolite
+          url: https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml
+        - localpath: 03-Community/f4bio
+          name: f4bio
+          url: https://f4bio.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/feederbox826-plugins
+          name: feederbox826-plugins
+          url: https://feederbox826.github.io/plugins/main/index.yml
+        - localpath: 03-Community/feederbox826-stashlist
+          name: feederbox826-stashlist
+          url: https://feederbox826.github.io/stashlist/main/index.yml
+        - localpath: 03-Community/feederbox826-themes
+          name: feederbox826-themes
+          url: https://feederbox826.github.io/themes/main/index.yml
+        - localpath: 03-Community/fishnetfetish
+          name: fishnetfetish
+          url: https://fishnetfetish.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/gcrosemond
+          name: gcrosemond
+          url: https://gcrosemond.github.io/GroupCover/index.yml
+        - localpath: 03-Community/gomeng-dev-engines
+          name: gomeng-dev-engines
+          url: https://raw.githubusercontent.com/gomeng-dev/stash-recommendation-server/main/engines.yml
+        - localpath: 03-Community/gomeng-dev-index
+          name: gomeng-dev-index
+          url: https://raw.githubusercontent.com/gomeng-dev/stash-recommendation-server/main/index.yml
+        - localpath: 03-Community/hashgambit
+          name: hashgambit
+          url: https://hashgambit.github.io/StashScripts/stable/index.yml
+        - localpath: 03-Community/heman
+          name: heman
+          url: https://heman.codeberg.page/role-tagger/index.yml
+        - localpath: 03-Community/hippochapel
+          name: hippochapel
+          url: https://hippochapel.github.io/hippo-stash-plugins/main/index.yml
+        - localpath: 03-Community/hisoka343
+          name: hisoka343
+          url: https://hisoka343.github.io/stashapp-subtitle-plugin-support/main/index.yml
+        - localpath: 03-Community/iamkontrast
+          name: iamkontrast
+          url: https://iamkontrast.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/jacksyy420
+          name: jacksyy420
+          url: https://jacksyy420.github.io/Stash-Plugins/index.yml
+        - localpath: 03-Community/jay4242
+          name: jay4242
+          url: https://jay4242.github.io/whisper_transcribe/main/index.yml
+        - localpath: 03-Community/jsmthy
+          name: jsmthy
+          url: https://jsmthy.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/jweno
+          name: jweno
+          url: https://jweno.github.io/stash-clips-source/main/index.yml
+        - localpath: 03-Community/k6cc
+          name: k6cc
+          url: https://k6cc.github.io/stash-plugins/plugins/main/index.yml
+        - localpath: 03-Community/kokkeng1
+          name: kokkeng1
+          url: https://kokkeng1.github.io/stash_plugin_custom/index.yml
+        - localpath: 03-Community/lowgrade12
+          name: lowgrade12
+          url: https://lowgrade12.github.io/hot-or-not/main/index.yml
+        - localpath: 03-Community/lurking987
+          name: lurking987
+          url: https://lurking987.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/minasukihikimuna
+          name: minasukihikimuna
+          url: https://minasukihikimuna.github.io/MidnightRider-Stash/index.yml
+        - localpath: 03-Community/misofist
+          name: misofist
+          url: https://misofist.github.io/misofist-stash-plugins/index.yml
+        - localpath: 03-Community/mrtoadx
+          name: mrtoadx
+          url: https://mrtoadx.github.io/MRStashRepository/main/index.yml
+        - localpath: 03-Community/OpenSourceLuffy
+          name: OpenSourceLuffy
+          url: https://OpenSourceLuffy.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/opietaylor911
+          name: opietaylor911
+          url: https://opietaylor911.github.io/StashPlugins/main/index.yml
+        - localpath: 03-Community/ordureconnoisseur
+          name: ordureconnoisseur
+          url: https://ordureconnoisseur.github.io/plugins/main/index.yml
+        - localpath: 03-Community/pepegasan
+          name: pepegasan
+          url: https://pepegasan.github.io/Stash-Folder-Sidebar-Plugin/main/index.yml
+        - localpath: 03-Community/pitaminvorn
+          name: pitaminvorn
+          url: https://pitaminvorn.github.io/stashapp-plugins-repo/main/index.yml
+        - localpath: 03-Community/pouki-dlb
+          name: pouki-dlb
+          url: https://pouki-dlb.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/qxxxgit
+          name: qxxxgit
+          url: https://qxxxgit.github.io/stash-plugins/index.yml
+        - localpath: 03-Community/rchrdcho
+          name: rchrdcho
+          url: https://rchrdcho.github.io/StashPlugins/main/index.yml
+        - localpath: 03-Community/rollainkraus
+          name: rollainkraus
+          url: https://rollainkraus.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/rosa-umineko
+          name: rosa-umineko
+          url: https://rosa-umineko.github.io/CommunityScripts/stable/index.yml
+        - localpath: 03-Community/rtm-stash
+          name: rtm-stash
+          url: https://rtm-stash.github.io/clean-scene-details/main/index.yml
+        - localpath: 03-Community/s3l3ct3dloves
+          name: s3l3ct3dloves
+          url: https://s3l3ct3dloves.github.io/stashPlugins/stable/index.yml
+        - localpath: 03-Community/sanjiswe
+          name: sanjiswe
+          url: https://sanjiswe.github.io/plugins/main/index.yml
+        - localpath: 03-Community/savesometimeforlime
+          name: savesometimeforlime
+          url: https://savesometimeforlime.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/secondfolder
+          name: secondfolder
+          url: https://secondfolder.github.io/stash-plugins/stable/index.yml
+        - localpath: 03-Community/serechops
+          name: serechops
+          url: https://serechops.github.io/Serechops-Stash/index.yml
+        - localpath: 03-Community/Servbot91-Ascension
+          name: Servbot91-Ascension
+          url: https://raw.githubusercontent.com/Servbot91/Ascension/main/plugins/manifest.yml
+        - localpath: 03-Community/Servbot91-deckviewer
+          name: Servbot91-deckviewer
+          url: https://raw.githubusercontent.com/Servbot91/Deck-Viewer/main/plugins/manifest.yml
+        - localpath: 03-Community/Servbot91-DiceR
+          name: Servbot91-DiceR
+          url: https://raw.githubusercontent.com/Servbot91/DiceR/refs/heads/main/plugins/manifest.yml
+        - localpath: 03-Community/Servbot91-Sakotos
+          name: Servbot91-Sakotos
+          url: https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml
+        - localpath: 03-Community/shackofnoreturn
+          name: shackofnoreturn
+          url: https://shackofnoreturn.github.io/stashapp-plugin-advanced-scene-ratings/main/index.yml
+        - localpath: 03-Community/shinekokunoichi
+          name: shinekokunoichi
+          url: https://shinekokunoichi.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/sneakyninja256
+          name: sneakyninja256
+          url: https://sneakyninja256.github.io/stash-plugins/stable/index.yml
+        - localpath: 03-Community/spaceyuck
+          name: spaceyuck
+          url: https://spaceyuck.github.io/stash-plugins/index.yml
+        - localpath: 03-Community/stash-of-awesomeness
+          name: stash-of-awesomeness
+          url: https://stash-of-awesomeness.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/stg-annon
+          name: stg-annon
+          url: https://stg-annon.github.io/StashScripts/stable/index.yml
+        - localpath: 03-Community/stickystash
+          name: stickystash
+          url: https://stickystash.github.io/Sticky/index.yml
+        - localpath: 03-Community/surging9143
+          name: surging9143
+          url: https://surging9143.codeberg.page/index.yml
+        - localpath: 03-Community/theuser9839
+          name: theuser9839
+          url: https://theuser9839.github.io/stash_plugins/main/index.yml
+        - localpath: 03-Community/trek-e
+          name: trek-e
+          url: https://raw.githubusercontent.com/trek-e/Stash2Plex/main/index.yml
+        - localpath: 03-Community/uncertainmongoose
+          name: uncertainmongoose
+          url: https://uncertainmongoose.github.io/dracula-for-stash/index.yml
+        - localpath: 03-Community/valkyr-js-stash-plugins
+          name: valkyr-js-stash-plugins
+          url: https://valkyr-js.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/valkyr-js-stash-plugins-private
+          name: valkyr-js-stash-plugins-private
+          url: https://valkyr-js.github.io/stash-plugins-private/index.yml
+        - localpath: 03-Community/voidimproper
+          name: voidimproper
+          url: https://voidimproper.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/W0lfieW0lf
+          name: W0lfieW0lf
+          url: https://raw.githubusercontent.com/W0lfieW0lf/StashApp-Tools/main/_site/index.yml
+        - localpath: 03-Community/withoutpants
+          name: withoutpants
+          url: https://withoutpants.github.io/stash-plugin-prototypes/main/index.yml
+        - localpath: 03-Community/xiosensei
+          name: xiosensei
+          url: https://xiosensei.github.io/Xio-Stash/index.yml
+        - localpath: 03-Community/xlxil
+          name: xlxil
+          url: https://xlxil.github.io/stash-plugins/main/index.yml
+        - localpath: 03-Community/zzzinscode
+          name: zzzinscode
+          url: https://zzzinscode.github.io/stashapp-plugins/main/index.yml

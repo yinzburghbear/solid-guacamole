@@ -1,0 +1,277 @@
+{
+  "root": "C:\\Users\\jason\\.stash\\plugins",
+  "moves": [
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\0gql-intercept",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\0gql-intercept"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\audio-transcodes",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\audio-transcodes"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\BulkGEVIPerformerScrape",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\BulkGEVIPerformerScrape"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\BulkImageScrape",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\BulkImageScrape"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\BulkPerformerScraper",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\jacksyy420\\BulkPerformerScraper"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\CommunityScriptsUILibrary",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\CommunityScriptsUILibrary"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\dark-mode-theme",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\dark-mode-theme"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\defaultDataForPath",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\defaultDataForPath"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\edit-unorganized",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\edit-unorganized"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\externalLinksEnhanced",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\qxxxgit\\externalLinksEnhanced"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\flexibleDateInput",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\qxxxgit\\flexibleDateInput"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\GalleryMode",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\hippochapel\\GalleryMode"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\GroupDetails",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\GroupDetails"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\groupManagement",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\misofist\\groupManagement"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\hide-donate",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\hide-donate"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\hide-ocount",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\hide-ocount"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\imageGalleryNavigation",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\imageGalleryNavigation"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\LibraryCleanup",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\OpenSourceLuffy\\LibraryCleanup"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\nationality-tag",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\nationality-tag"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\nfoSceneParser",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\nfoSceneParser"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\no-speed",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\no-speed"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\normalizePerformerFields",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\normalizePerformerFields"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\opie_performerCircumcisedBadge",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\opie_performerCircumcisedBadge"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\performer-grid",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\performer-grid"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\performerStashboxUrlToID",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\performerStashboxUrlToID"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\phashDuplicateTagger",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\stg-annon\\phashDuplicateTagger"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\PythonDepManager",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\PythonDepManager"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\role-tagger",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\heman\\role-tagger"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\scanImageScrape",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\scanImageScrape"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\scene-refresh",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\AnonTester\\scene-refresh"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\sceneMatcher",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\sceneMatcher"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\ScrapeLens",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\rchrdcho\\ScrapeLens"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\SpriteTab",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\hippochapel\\SpriteTab"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchQueryEdit",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchQueryEdit"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchResultToggle",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchResultToggle"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchSave",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchSave"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchSearch",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchSearch"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\StashBoxSubmit",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\OpenSourceLuffy\\StashBoxSubmit"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashdb-api",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\stashdb-api"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashdb-fullimg",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\stashdb-fullimg"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashDisableAll",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashDisableAll"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashEnableFromSave",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashEnableFromSave"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashMarkdown",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashMarkdown"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashNewPerformerFilterButton",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashNewPerformerFilterButton"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerImageCropper",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerImageCropper"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerMarkersTab",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerMarkersTab"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerTaggerAdditions",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerTaggerAdditions"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashRightClickGalleries",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashRightClickGalleries"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashRightClickImages",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashRightClickImages"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerAdditions",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerAdditions"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerColorizer",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerColorizer"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerDraftSubmit",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerDraftSubmit"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashStashIDCopy",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashStashIDCopy"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashStashIDIcon",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashStashIDIcon"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashToggleSceneSprites",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashToggleSceneSprites"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stashUserscriptLibrary7dJx1qPFork",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashUserscriptLibrary7dJx1qPFork"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stats",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\stats"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\stats_enhancer",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dmanitoba\\stats_enhancer"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\sticky",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\stickystash\\sticky"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\StudioDashboard",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\rollainkraus\\StudioDashboard"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\studioManager",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\studioManager"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\tagCategories",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\pepegasan\\tagCategories"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\tagCopyPaste",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\tagCopyPaste"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\tagger-img-res",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\tagger-img-res"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\tagManager",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\tagManager"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\titleFromFilename",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\titleFromFilename"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\videoChapterMarkers",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\videoChapterMarkers"
+    },
+    {
+      "source": "C:\\Users\\jason\\.stash\\plugins\\wfke",
+      "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\wfke"
+    }
+  ]
+}

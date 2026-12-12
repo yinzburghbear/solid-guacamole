@@ -1,0 +1,1772 @@
+[
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\0gql-intercept",
+    "status": "migrated",
+    "notes": "",
+    "id": "0gql-intercept",
+    "version": "0.2.0-1bc20d4",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\0gql-intercept"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\audio-transcodes",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: audio-transcodes.yml",
+    "id": "audio-transcodes",
+    "version": "0.2-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\audio-transcodes"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\BulkGEVIPerformerScrape",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: BulkGEVIPerformerScrape.yml",
+    "id": "BulkGEVIPerformerScrape",
+    "version": "1.1.3-4b6a95a",
+    "repository": "https://yinzburghbear.github.io/solid-guacamole/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\BulkGEVIPerformerScrape"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\BulkImageScrape",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: bulkImageScrape.py, BulkImageScrape.yml",
+    "id": "BulkImageScrape",
+    "version": "0.3.6-4db934c",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\BulkImageScrape"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\BulkPerformerScraper",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: BulkPerformerScraper.yml",
+    "id": "BulkPerformerScraper",
+    "version": "0.5.4",
+    "repository": "https://jacksyy420.github.io/Stash-Plugins/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\jacksyy420\\BulkPerformerScraper"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\CommunityScriptsUILibrary",
+    "status": "migrated",
+    "notes": "",
+    "id": "CommunityScriptsUILibrary",
+    "version": "1.0.0-512fbb8",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\CommunityScriptsUILibrary"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\dark-mode-theme",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: dark-mode-theme.yml",
+    "id": "dark-mode-theme",
+    "version": "1.0.3-037ccab",
+    "repository": "https://yinzburghbear.github.io/solid-guacamole/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\dark-mode-theme"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\defaultDataForPath",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: defaultDataForPath.js, defaultDataForPath.yml, master_onlyfans_creators.json",
+    "id": "defaultDataForPath",
+    "version": "1.1-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\defaultDataForPath"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\edit-unorganized",
+    "status": "migrated",
+    "notes": "",
+    "id": "edit-unorganized",
+    "version": "0.2.0-93007e2",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\edit-unorganized"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\externalLinksEnhanced",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: externalLinksEnhanced.js",
+    "id": "externalLinksEnhanced",
+    "version": "1.2-bfdbba9",
+    "repository": "https://qxxxgit.github.io/stash-plugins/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\qxxxgit\\externalLinksEnhanced"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\flexibleDateInput",
+    "status": "migrated",
+    "notes": "",
+    "id": "flexibleDateInput",
+    "version": "1.1-c81786a",
+    "repository": "https://qxxxgit.github.io/stash-plugins/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\qxxxgit\\flexibleDateInput"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\Flexoki",
+    "status": "unmatched",
+    "notes": "",
+    "id": "Flexoki",
+    "version": "1.14.4",
+    "repository": "https://yinzburghbear.github.io/Stash-Unified-Repository/index.yml"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\GalleryMode",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: gallery.js, GalleryMode.py, GalleryMode.yml",
+    "id": "GalleryMode",
+    "version": "1.1-040b4cd",
+    "repository": "https://hippochapel.github.io/hippo-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\hippochapel\\GalleryMode"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\GroupDetails",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: GroupDetails.js, GroupDetails.yml",
+    "id": "GroupDetails",
+    "version": "0.2.3-e1e7522",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\GroupDetails"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\groupManagement",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: groupManagement.yml",
+    "id": "groupManagement",
+    "version": "1.0-",
+    "repository": "https://misofist.github.io/misofist-stash-plugins/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\misofist\\groupManagement"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\hide-donate",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: hide-donate.yml",
+    "id": "hide-donate",
+    "version": "0.1-4f38ac0",
+    "repository": "https://feederbox826.github.io/themes/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\hide-donate"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\hide-ocount",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: hide-ocount.yml",
+    "id": "hide-ocount",
+    "version": "0.1-043ac16",
+    "repository": "https://feederbox826.github.io/themes/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\hide-ocount"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\imageGalleryNavigation",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: imageGalleryNavigation.yml",
+    "id": "imageGalleryNavigation",
+    "version": "0.4-c981bc4",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\imageGalleryNavigation"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\LibraryCleanup",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: LibraryCleanup.yml",
+    "id": "LibraryCleanup",
+    "version": "1.0.1-8cfcd28",
+    "repository": "https://OpenSourceLuffy.github.io/stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\OpenSourceLuffy\\LibraryCleanup"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\nationality-tag",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: nationality-tag.js",
+    "id": "nationality-tag",
+    "version": "0.1.0-5cd03f1",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\nationality-tag"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\nfoSceneParser",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: config.py, nfoParser.py, nfoSceneParser.yml",
+    "id": "nfoSceneParser",
+    "version": "1.5.0-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\nfoSceneParser"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\no-speed",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: no-speed.yml",
+    "id": "no-speed",
+    "version": "0.1-d35668a",
+    "repository": "https://feederbox826.github.io/themes/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\no-speed"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\normalizePerformerFields",
+    "status": "migrated",
+    "notes": "",
+    "id": "normalizePerformerFields",
+    "version": "1.1.0-97f546e",
+    "repository": "https://yinzburghbear.github.io/solid-guacamole/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\normalizePerformerFields"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\opie_performerCircumcisedBadge",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: opie_performerCircumcisedManager.js",
+    "id": "opie_performerCircumcisedBadge",
+    "version": "0.1.0-32c324a",
+    "repository": "https://yinzburghbear.github.io/solid-guacamole/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\opie_performerCircumcisedBadge"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\performer-grid",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: performer-grid.yml",
+    "id": "performer-grid",
+    "version": "0.1-74bba71",
+    "repository": "https://feederbox826.github.io/themes/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-themes\\performer-grid"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\performerStashboxUrlToID",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: performerStashboxUrlToID.py, performerStashboxUrlToID.yml",
+    "id": "performerStashboxUrlToID",
+    "version": "0.3-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\performerStashboxUrlToID"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\phashDuplicateTagger",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: config.py, phashDuplicateTagger.yml",
+    "id": "phashDuplicateTagger",
+    "version": "0.1.5-4d6187c",
+    "repository": "https://stg-annon.github.io/StashScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\stg-annon\\phashDuplicateTagger"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\PythonDepManager",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: deps.py, PythonDepManager.yml",
+    "id": "PythonDepManager",
+    "version": "0.1.0-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\PythonDepManager"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\role-tagger",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: role-tagger\\role_scraper.py",
+    "id": "role-tagger",
+    "version": "2.5.0-d25c268",
+    "repository": "https://heman.codeberg.page/role-tagger/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\heman\\role-tagger"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\scanImageScrape",
+    "status": "migrated",
+    "notes": "",
+    "id": "scanImageScrape",
+    "version": "1.1.0-9ee5e0c",
+    "repository": "https://yinzburghbear.github.io/solid-guacamole/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\01-Custom\\badyinzbear-solidguacamole\\scanImageScrape"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\scene-refresh",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: scene-refresh.js",
+    "id": "scene-refresh",
+    "version": "2.0.0",
+    "repository": "https://raw.githubusercontent.com/AnonTester/stash-plugin-repo/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\AnonTester\\scene-refresh"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\sceneMatcher",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: scene-matcher.js, sceneMatcher.yml, scene_matcher.py, stashbox_api.py",
+    "id": "sceneMatcher",
+    "version": "1.2.0-4dec95b",
+    "repository": "https://carrotwaxr.github.io/stash-plugins/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\sceneMatcher"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\ScrapeLens",
+    "status": "migrated",
+    "notes": "",
+    "id": "ScrapeLens",
+    "version": "1.1.0-e180481",
+    "repository": "https://rchrdcho.github.io/StashPlugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\rchrdcho\\ScrapeLens"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\SpriteTab",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: sprites.js, SpriteTab.yml",
+    "id": "SpriteTab",
+    "version": "1.6-de54cd4",
+    "repository": "https://hippochapel.github.io/hippo-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\hippochapel\\SpriteTab"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchQueryEdit",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashBatchQueryEdit.yml",
+    "id": "stashBatchQueryEdit",
+    "version": "0.6.1-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchQueryEdit"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchResultToggle",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashBatchResultToggle.js, stashBatchResultToggle.yml",
+    "id": "stashBatchResultToggle",
+    "version": "0.6.2-b86a30a",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchResultToggle"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchSave",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashBatchSave.yml",
+    "id": "stashBatchSave",
+    "version": "0.6.1-0d840ce",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchSave"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashBatchSearch",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashBatchSearch.yml",
+    "id": "stashBatchSearch",
+    "version": "0.4.3-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashBatchSearch"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\StashBoxSubmit",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: lookups.json, on_site.json, osl-updates.js, ready.json, refresh_runner.json, sent.json, StashBoxSubmit.yml, stashbox_submit.py",
+    "id": "StashBoxSubmit",
+    "version": "0.3-52302f8",
+    "repository": "https://OpenSourceLuffy.github.io/stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\OpenSourceLuffy\\StashBoxSubmit"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashdb-api",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashdb-api.js, stashdb-api.yml",
+    "id": "stashdb-api",
+    "version": "0.1.1-05de81b",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\stashdb-api"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashdb-fullimg",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashdb-fullimg.js, stashdb-fullimg.yml",
+    "id": "stashdb-fullimg",
+    "version": "0.2.1-787d936",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\stashdb-fullimg"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashDisableAll",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: disableSave.py, stashDisableAll.yml",
+    "id": "stashDisableAll",
+    "version": "0.1-d90b524",
+    "repository": "https://serechops.github.io/Serechops-Stash/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashDisableAll"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashEnableFromSave",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashEnableFromSave.py, stashEnableFromSave.yml",
+    "id": "stashEnableFromSave",
+    "version": "0.1-b3768c9",
+    "repository": "https://serechops.github.io/Serechops-Stash/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashEnableFromSave"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashMarkdown",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashMarkdown.yml",
+    "id": "stashMarkdown",
+    "version": "0.6-5b84499",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashMarkdown"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashNewPerformerFilterButton",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashNewPerformerFilterButton.yml",
+    "id": "stashNewPerformerFilterButton",
+    "version": "0.4.2-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashNewPerformerFilterButton"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerImageCropper",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashPerformerImageCropper.yml",
+    "id": "stashPerformerImageCropper",
+    "version": "0.3.3-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerImageCropper"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerMarkersTab",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashPerformerMarkersTab.yml",
+    "id": "stashPerformerMarkersTab",
+    "version": "0.2.2-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerMarkersTab"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashPerformerTaggerAdditions",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashPerformerTaggerAdditions.js, stashPerformerTaggerAdditions.yml",
+    "id": "stashPerformerTaggerAdditions",
+    "version": "0.2.1-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashPerformerTaggerAdditions"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashRightClickGalleries",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashRightClickGalleries.js, stashRightClickGalleries.yml",
+    "id": "stashRightClickGalleries",
+    "version": "1.1-65a2116",
+    "repository": "https://serechops.github.io/Serechops-Stash/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashRightClickGalleries"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashRightClickImages",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashRightClickImages.js, stashRightClickImages.yml",
+    "id": "stashRightClickImages",
+    "version": "1.3-dff87c3",
+    "repository": "https://serechops.github.io/Serechops-Stash/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashRightClickImages"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerAdditions",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashSceneTaggerAdditions.yml",
+    "id": "stashSceneTaggerAdditions",
+    "version": "0.3.3-4e04ab3",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerAdditions"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerColorizer",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashSceneTaggerColorizer.yml",
+    "id": "stashSceneTaggerColorizer",
+    "version": "0.7.3-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerColorizer"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashSceneTaggerDraftSubmit",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashSceneTaggerDraftSubmit.js, stashSceneTaggerDraftSubmit.yml",
+    "id": "stashSceneTaggerDraftSubmit",
+    "version": "0.1.5-0dc09e0",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashSceneTaggerDraftSubmit"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashStashIDCopy",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashStashIDCopy.js, stashStashIDCopy.yml",
+    "id": "stashStashIDCopy",
+    "version": "0.9.2-161c95b",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashStashIDCopy"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashStashIDIcon",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashStashIDIcon.js, stashStashIDIcon.yml",
+    "id": "stashStashIDIcon",
+    "version": "0.4-77d8aea",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashStashIDIcon"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashToggleSceneSprites",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashToggleSceneSprites.js",
+    "id": "stashToggleSceneSprites",
+    "version": "0.3-ace7b96",
+    "repository": "https://serechops.github.io/Serechops-Stash/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\serechops\\stashToggleSceneSprites"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stashUserscriptLibrary7dJx1qPFork",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashUserscriptLibrary7dJx1qPFork.yml",
+    "id": "stashUserscriptLibrary7dJx1qPFork",
+    "version": "0.43.2-eaf84cc",
+    "repository": "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dogmadragon_7dJx1qP-stash-plugins\\stashUserscriptLibrary7dJx1qPFork"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stats",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stats.yml",
+    "id": "stats",
+    "version": "1.1-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\stats"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\stats_enhancer",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stats_enhancer.js, stats_enhancer.yml",
+    "id": "stats_enhancer",
+    "version": "1.1.1-90bced8",
+    "repository": "https://dmanitoba.github.io/stash_plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\dmanitoba\\stats_enhancer"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\sticky",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: sticky.yml, js\\group-page.js, js\\page-actions.js, js\\performer-page.js",
+    "id": "sticky",
+    "version": "2.0.2",
+    "repository": "https://stickystash.github.io/Sticky/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\stickystash\\sticky"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\StudioDashboard",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: StudioDashboard.js",
+    "id": "StudioDashboard",
+    "version": "0.1.2-b907332",
+    "repository": "https://rollainkraus.github.io/stash-plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\rollainkraus\\StudioDashboard"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\studioManager",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: studio-manager.js, studioManager.yml",
+    "id": "studioManager",
+    "version": "0.1.1-0fd23c3",
+    "repository": "https://carrotwaxr.github.io/stash-plugins/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\studioManager"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\tagCategories",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: tagCategories.yml",
+    "id": "tagCategories",
+    "version": "1.10.2-3710669",
+    "repository": "https://pepegasan.github.io/Stash-Folder-Sidebar-Plugin/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\pepegasan\\tagCategories"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\tagCopyPaste",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: tagCopyPaste.js, tagCopyPaste.yml",
+    "id": "tagCopyPaste",
+    "version": "0.5-0587f0d",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\tagCopyPaste"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\tagger-img-res",
+    "status": "migrated",
+    "notes": "",
+    "id": "tagger-img-res",
+    "version": "0.1.1-0f8b1db",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\tagger-img-res"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\tagManager",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: stashdb_api.py, tag-manager.js, tagManager.yml, tag_manager.py, cache\\tags_fansdb.cc_graphql_284d3fe18b90.json, cache\\tags_stashdb.org_graphql_517a757189e7.json, cache\\tags_theporndb.net_graphql_53b1e1af2fa0.json",
+    "id": "tagManager",
+    "version": "0.7.1-84bc602",
+    "repository": "https://carrotwaxr.github.io/stash-plugins/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\carrotwaxr_stash-plugins\\tagManager"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\titleFromFilename",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: titleFromFilename.yml",
+    "id": "titleFromFilename",
+    "version": "1.2-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\titleFromFilename"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\videoChapterMarkers",
+    "status": "migrated",
+    "notes": "Possible hardcoded paths: videoChapterMarkers.yml",
+    "id": "videoChapterMarkers",
+    "version": "1.1-43feb59",
+    "repository": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\02-Official\\stashapp\\videoChapterMarkers"
+  },
+  {
+    "source": "C:\\Users\\jason\\.stash\\plugins\\wfke",
+    "status": "migrated",
+    "notes": "",
+    "id": "wfke",
+    "version": "1.0.1-99c8bf3",
+    "repository": "https://feederbox826.github.io/plugins/main/index.yml",
+    "destination": "C:\\Users\\jason\\.stash\\plugins\\03-Community\\feederbox826-plugins\\wfke"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\performerDuplicateFinder\\performerDuplicateFinder.js",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\performerDuplicateFinder\\performerDuplicateFinder.yml",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\PerformerWorkbench\\performer-workbench.js",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\PerformerWorkbench\\PerformerWorkbench.yml",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\81d243bd2c585b0f4821__mypyc.cp312-win_amd64.pyd",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\bin\\normalizer.exe",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\cacert.pem",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\core.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\py.typed",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\__main__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\__pycache__\\core.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi\\__pycache__\\__main__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\top_level.txt",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\certifi-2026.2.25.dist-info\\licenses\\LICENSE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\api.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cd.cp312-win_amd64.pyd",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cd.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\constant.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\legacy.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\md.cp312-win_amd64.pyd",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\md.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\models.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\py.typed",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\utils.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\version.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__main__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cli\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cli\\__main__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cli\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\cli\\__pycache__\\__main__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\api.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\cd.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\constant.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\legacy.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\md.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\models.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\utils.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\version.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer\\__pycache__\\__main__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\entry_points.txt",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\top_level.txt",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\charset_normalizer-3.4.6.dist-info\\licenses\\LICENSE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\codec.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\compat.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\core.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\idnadata.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\intranges.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\package_data.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\py.typed",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\uts46data.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\codec.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\compat.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\core.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\idnadata.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\intranges.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\package_data.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\uts46data.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna-3.11.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna-3.11.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna-3.11.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna-3.11.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\idna-3.11.dist-info\\licenses\\LICENSE.md",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\adapters.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\api.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\auth.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\certs.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\compat.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\cookies.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\exceptions.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\help.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\hooks.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\models.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\packages.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\sessions.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\status_codes.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\structures.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\utils.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\_internal_utils.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__version__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\adapters.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\api.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\auth.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\certs.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\compat.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\cookies.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\exceptions.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\help.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\hooks.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\models.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\packages.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\sessions.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\status_codes.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\structures.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\utils.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\_internal_utils.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests\\__pycache__\\__version__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\top_level.txt",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\licenses\\LICENSE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\requests-2.33.1.dist-info\\licenses\\NOTICE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\classes.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\log.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\marker_parse.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\py.typed",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\scrape_parser.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\stashapp.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\stashbox.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\stash_types.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\tools.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\classes.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\log.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\marker_parse.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\scrape_parser.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\stashapp.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\stashbox.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\stash_types.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\tools.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\REQUESTED",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\stashapi-0.1.4.dist-info\\licenses\\LICENSE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions-4.15.0.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions-4.15.0.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions-4.15.0.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions-4.15.0.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\typing_extensions-4.15.0.dist-info\\licenses\\LICENSE",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\connection.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\connectionpool.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\exceptions.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\fields.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\filepost.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\poolmanager.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\py.typed",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\response.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\_base_connection.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\_collections.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\_request_methods.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\_version.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\pyopenssl.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\socks.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\connection.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\emscripten_fetch_worker.js",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\fetch.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\request.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\response.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__pycache__\\connection.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__pycache__\\fetch.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__pycache__\\request.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__pycache__\\response.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\emscripten\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\__pycache__\\pyopenssl.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\__pycache__\\socks.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\contrib\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\connection.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\probe.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\__pycache__\\connection.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\__pycache__\\probe.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\http2\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\connection.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\proxy.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\request.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\response.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\retry.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\ssltransport.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\ssl_.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\ssl_match_hostname.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\timeout.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\url.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\util.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\wait.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__init__.py",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\connection.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\proxy.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\request.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\response.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\retry.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\ssltransport.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\ssl_.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\ssl_match_hostname.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\timeout.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\url.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\util.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\wait.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\util\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\connection.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\connectionpool.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\exceptions.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\fields.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\filepost.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\poolmanager.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\response.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\_base_connection.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\_collections.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\_request_methods.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\_version.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3\\__pycache__\\__init__.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3-2.6.3.dist-info\\INSTALLER",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3-2.6.3.dist-info\\METADATA",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3-2.6.3.dist-info\\RECORD",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3-2.6.3.dist-info\\WHEEL",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\urllib3-2.6.3.dist-info\\licenses\\LICENSE.txt",
+    "notes": "No enclosing manifest; untouched"
+  },
+  {
+    "status": "unmanaged",
+    "source": "C:\\Users\\jason\\.stash\\plugins\\py_dependencies\\stashapi\\__pycache__\\typing_extensions.cpython-312.pyc",
+    "notes": "No enclosing manifest; untouched"
+  }
+]
