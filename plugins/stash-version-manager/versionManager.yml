@@ -1,0 +1,20 @@
+name: Plugin & Scraper Version Manager
+description: Local Git snapshots and change reports for Stash plugins and scrapers.
+version: 1.0.0
+exec:
+  - python3
+  - '{pluginDir}/versionManager.py'
+interface: raw
+tasks:
+  - name: Backup All
+    defaultArgs:
+      mode: all
+  - name: Backup Plugins
+    defaultArgs:
+      mode: plugins
+  - name: Backup Scrapers
+    defaultArgs:
+      mode: scrapers
+  - name: Generate Change Report
+    defaultArgs:
+      mode: report
